@@ -2,6 +2,8 @@
 
 A professional, secure password generator tool built with Python, featuring both CLI and GUI interfaces. This tool uses cryptographically strong random number generation to create secure passwords for your applications and accounts.
 
+![Password Generator](https://i.postimg.cc/ZK4yQ41R/Screenshot-2026-02-04-205455.png)
+
 **Author:** RIFINOO  
 **License:** MIT License
 
@@ -39,7 +41,7 @@ A professional, secure password generator tool built with Python, featuring both
 
 1. **Clone or download this repository:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/ps-xx/Password-generator.git
    cd password-generator
    ```
 
@@ -63,7 +65,7 @@ A professional, secure password generator tool built with Python, featuring both
 
 1. **Clone or download this repository:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/ps-xx/Password-generator.git
    cd password-generator
    ```
 
@@ -130,21 +132,14 @@ python3 main.py
 5. View password strength analysis with visual meter
 6. Copy password to clipboard (automatic or on-demand)
 
-**Screenshot Placeholder:**
-```
-┌─────────────────────────────────────────────────────────┐
-│  🔐 Interactive Password Generator                      │
-│  Secure • Professional • Beautiful                      │
-└─────────────────────────────────────────────────────────┘
+**Screenshot:**
 
-What would you like to do?
-  ❯ 🔑 Generate Password
-    ⚙️  Settings
-    ℹ️  About
-    ❌ Exit
-```
+![Interactive CLI Screenshot](https://i.postimg.cc/ZK4yQ41R/Screenshot-2026-02-04-205455.png)
+
+*Note: Add your screenshot image to the `screenshots/` folder and update the filename above.*
 
 ### CLI Version
+
 
 **Basic Usage:**
 
@@ -208,6 +203,7 @@ python gui.py
 ```
 
 **Note:** Make sure you have a display/GUI environment available (not suitable for headless servers).
+
 
 The GUI provides:
 - Slider for password length (4-64 characters)
